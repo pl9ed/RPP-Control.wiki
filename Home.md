@@ -2,10 +2,7 @@ Welcome to the RPP-Control wiki!
 
 See the sidebar for details about VIs within specific components
 
-## CS Terminology Crash Course
-### Data Types
-[Wikipedia Article on CS Data Types](https://en.wikipedia.org/wiki/Data_type)
-
+## Relevant CS Concepts
 **integer**: int, straightforward numerical integer values 
 
 e.x. 1, 0, 32
