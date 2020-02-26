@@ -1,6 +1,6 @@
 Welcome to the RPP-Control wiki!
 
-See the sidebar for details about VIs within specific components
+See the sidebar for detailed information about each VI
 
 ### VI Index
 #### Input Components
