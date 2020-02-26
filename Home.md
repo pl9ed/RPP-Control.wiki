@@ -2,7 +2,6 @@ Welcome to the RPP-Control wiki!
 
 See the sidebar for detailed information about each VI
 
-### VI Index
 #### Input Components
 importExcel: read data from Excel file
 
